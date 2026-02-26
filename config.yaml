@@ -1,0 +1,42 @@
+generation:
+  seed: 42
+  documents_per_category: 25
+
+categories:
+  general_pii:
+    enabled: true
+    description: "General PII - emails, HR docs, customer data"
+  us_pii:
+    enabled: true
+    description: "US-specific PII - SSN, EIN, ITIN, driver's license"
+  uk_pii:
+    enabled: true
+    description: "UK-specific PII - NINO, NHS, passport, driving licence"
+  france_pii:
+    enabled: true
+    description: "France-specific PII - INSEE/NIR, CNI, passport"
+  germany_pii:
+    enabled: true
+    description: "Germany-specific PII - Personalausweis, Steuer-ID"
+  japan_pii:
+    enabled: true
+    description: "Japan-specific PII - My Number, passport"
+  china_pii:
+    enabled: true
+    description: "China-specific PII - Resident ID, passport"
+  india_pii:
+    enabled: true
+    description: "India-specific PII - Aadhaar, PAN, Voter ID"
+  phi:
+    enabled: true
+    description: "Protected Health Information - HIPAA/HITECH"
+  sox_glba:
+    enabled: true
+    description: "Financial regulatory - SOX/GLBA compliance"
+  pci:
+    enabled: true
+    description: "Payment Card Industry - PCI DSS"
+
+output:
+  directory: "output"
+  generate_summary: true

@@ -1,0 +1,8 @@
+output/
+scenes/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+*.zip
+.claude/

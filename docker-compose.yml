@@ -1,0 +1,7 @@
+services:
+  generator:
+    build: .
+    volumes:
+      - ./output:/app/output
+      - ./scenes:/app/scenes
+      - ./config.yaml:/app/config.yaml
